@@ -58,3 +58,10 @@ If using essentials, you can find the world you are in under the location tab of
 Permission: `antiworldfly.use`
 
 Remove the <world> from the list of blocked worlds. For help, see above.
+
+***
+
+### `/awf world`
+Permission: `antiworldfly.use`
+
+Display the world you are currently in. Must be run as a player.
